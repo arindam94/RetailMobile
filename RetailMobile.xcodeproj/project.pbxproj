@@ -1,0 +1,642 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		42CF2DD630C1A326000DEB0F /* Catalog in Frameworks */ = {isa = PBXBuildFile; productRef = 42CF2DD530C1A326000DEB0F /* Catalog */; };
+		42CF2DD930C1A34B000DEB0F /* Cart in Frameworks */ = {isa = PBXBuildFile; productRef = 42CF2DD830C1A34B000DEB0F /* Cart */; };
+		42CF2DDC30C1A366000DEB0F /* Account in Frameworks */ = {isa = PBXBuildFile; productRef = 42CF2DDB30C1A366000DEB0F /* Account */; };
+		42CF2DDF30C1A378000DEB0F /* Checkout in Frameworks */ = {isa = PBXBuildFile; productRef = 42CF2DDE30C1A378000DEB0F /* Checkout */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		42CF2DB830C1A202000DEB0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 42CF2DA230C1A1FF000DEB0F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 42CF2DA930C1A1FF000DEB0F;
+			remoteInfo = RetailMobile;
+		};
+		42CF2DC230C1A202000DEB0F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 42CF2DA230C1A1FF000DEB0F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 42CF2DA930C1A1FF000DEB0F;
+			remoteInfo = RetailMobile;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		42CF2DAA30C1A1FF000DEB0F /* RetailMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RetailMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		42CF2DB730C1A202000DEB0F /* RetailMobileTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailMobileTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		42CF2DC130C1A202000DEB0F /* RetailMobileUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RetailMobileUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		42CF2DAC30C1A1FF000DEB0F /* RetailMobile */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RetailMobile;
+			sourceTree = "<group>";
+		};
+		42CF2DBA30C1A202000DEB0F /* RetailMobileTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RetailMobileTests;
+			sourceTree = "<group>";
+		};
+		42CF2DC430C1A202000DEB0F /* RetailMobileUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RetailMobileUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		42CF2DA730C1A1FF000DEB0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42CF2DDC30C1A366000DEB0F /* Account in Frameworks */,
+				42CF2DD930C1A34B000DEB0F /* Cart in Frameworks */,
+				42CF2DDF30C1A378000DEB0F /* Checkout in Frameworks */,
+				42CF2DD630C1A326000DEB0F /* Catalog in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42CF2DB430C1A202000DEB0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42CF2DBE30C1A202000DEB0F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		42CF2DA130C1A1FF000DEB0F = {
+			isa = PBXGroup;
+			children = (
+				42CF2DAC30C1A1FF000DEB0F /* RetailMobile */,
+				42CF2DBA30C1A202000DEB0F /* RetailMobileTests */,
+				42CF2DC430C1A202000DEB0F /* RetailMobileUITests */,
+				42CF2DAB30C1A1FF000DEB0F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		42CF2DAB30C1A1FF000DEB0F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				42CF2DAA30C1A1FF000DEB0F /* RetailMobile.app */,
+				42CF2DB730C1A202000DEB0F /* RetailMobileTests.xctest */,
+				42CF2DC130C1A202000DEB0F /* RetailMobileUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42CF2DA930C1A1FF000DEB0F /* RetailMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42CF2DCB30C1A202000DEB0F /* Build configuration list for PBXNativeTarget "RetailMobile" */;
+			buildPhases = (
+				42CF2DA630C1A1FF000DEB0F /* Sources */,
+				42CF2DA730C1A1FF000DEB0F /* Frameworks */,
+				42CF2DA830C1A1FF000DEB0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				42CF2DAC30C1A1FF000DEB0F /* RetailMobile */,
+			);
+			name = RetailMobile;
+			packageProductDependencies = (
+				42CF2DD530C1A326000DEB0F /* Catalog */,
+				42CF2DD830C1A34B000DEB0F /* Cart */,
+				42CF2DDB30C1A366000DEB0F /* Account */,
+				42CF2DDE30C1A378000DEB0F /* Checkout */,
+			);
+			productName = RetailMobile;
+			productReference = 42CF2DAA30C1A1FF000DEB0F /* RetailMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+		42CF2DB630C1A202000DEB0F /* RetailMobileTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42CF2DCE30C1A202000DEB0F /* Build configuration list for PBXNativeTarget "RetailMobileTests" */;
+			buildPhases = (
+				42CF2DB330C1A202000DEB0F /* Sources */,
+				42CF2DB430C1A202000DEB0F /* Frameworks */,
+				42CF2DB530C1A202000DEB0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				42CF2DB930C1A202000DEB0F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				42CF2DBA30C1A202000DEB0F /* RetailMobileTests */,
+			);
+			name = RetailMobileTests;
+			packageProductDependencies = (
+			);
+			productName = RetailMobileTests;
+			productReference = 42CF2DB730C1A202000DEB0F /* RetailMobileTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		42CF2DC030C1A202000DEB0F /* RetailMobileUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 42CF2DD130C1A202000DEB0F /* Build configuration list for PBXNativeTarget "RetailMobileUITests" */;
+			buildPhases = (
+				42CF2DBD30C1A202000DEB0F /* Sources */,
+				42CF2DBE30C1A202000DEB0F /* Frameworks */,
+				42CF2DBF30C1A202000DEB0F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				42CF2DC330C1A202000DEB0F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				42CF2DC430C1A202000DEB0F /* RetailMobileUITests */,
+			);
+			name = RetailMobileUITests;
+			packageProductDependencies = (
+			);
+			productName = RetailMobileUITests;
+			productReference = 42CF2DC130C1A202000DEB0F /* RetailMobileUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		42CF2DA230C1A1FF000DEB0F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					42CF2DA930C1A1FF000DEB0F = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					42CF2DB630C1A202000DEB0F = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 42CF2DA930C1A1FF000DEB0F;
+					};
+					42CF2DC030C1A202000DEB0F = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 42CF2DA930C1A1FF000DEB0F;
+					};
+				};
+			};
+			buildConfigurationList = 42CF2DA530C1A1FF000DEB0F /* Build configuration list for PBXProject "RetailMobile" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 42CF2DA130C1A1FF000DEB0F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				42CF2DD430C1A325000DEB0F /* XCLocalSwiftPackageReference "Packages/Catalog" */,
+				42CF2DD730C1A34B000DEB0F /* XCLocalSwiftPackageReference "Packages/Cart" */,
+				42CF2DDA30C1A365000DEB0F /* XCLocalSwiftPackageReference "Packages/Account" */,
+				42CF2DDD30C1A378000DEB0F /* XCLocalSwiftPackageReference "Packages/Checkout" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 42CF2DAB30C1A1FF000DEB0F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42CF2DA930C1A1FF000DEB0F /* RetailMobile */,
+				42CF2DB630C1A202000DEB0F /* RetailMobileTests */,
+				42CF2DC030C1A202000DEB0F /* RetailMobileUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		42CF2DA830C1A1FF000DEB0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42CF2DB530C1A202000DEB0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42CF2DBF30C1A202000DEB0F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		42CF2DA630C1A1FF000DEB0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42CF2DB330C1A202000DEB0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		42CF2DBD30C1A202000DEB0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		42CF2DB930C1A202000DEB0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 42CF2DA930C1A1FF000DEB0F /* RetailMobile */;
+			targetProxy = 42CF2DB830C1A202000DEB0F /* PBXContainerItemProxy */;
+		};
+		42CF2DC330C1A202000DEB0F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 42CF2DA930C1A1FF000DEB0F /* RetailMobile */;
+			targetProxy = 42CF2DC230C1A202000DEB0F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		42CF2DC930C1A202000DEB0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		42CF2DCA30C1A202000DEB0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		42CF2DCC30C1A202000DEB0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.modularstore.Catalog.RetailMobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		42CF2DCD30C1A202000DEB0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.modularstore.Catalog.RetailMobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		42CF2DCF30C1A202000DEB0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.modularstore.Catalog.RetailMobileTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RetailMobile.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RetailMobile";
+			};
+			name = Debug;
+		};
+		42CF2DD030C1A202000DEB0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.modularstore.Catalog.RetailMobileTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RetailMobile.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RetailMobile";
+			};
+			name = Release;
+		};
+		42CF2DD230C1A202000DEB0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.modularstore.Catalog.RetailMobileUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RetailMobile;
+			};
+			name = Debug;
+		};
+		42CF2DD330C1A202000DEB0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S5YKU2DA83;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.modularstore.Catalog.RetailMobileUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RetailMobile;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		42CF2DA530C1A1FF000DEB0F /* Build configuration list for PBXProject "RetailMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42CF2DC930C1A202000DEB0F /* Debug */,
+				42CF2DCA30C1A202000DEB0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		42CF2DCB30C1A202000DEB0F /* Build configuration list for PBXNativeTarget "RetailMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42CF2DCC30C1A202000DEB0F /* Debug */,
+				42CF2DCD30C1A202000DEB0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		42CF2DCE30C1A202000DEB0F /* Build configuration list for PBXNativeTarget "RetailMobileTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42CF2DCF30C1A202000DEB0F /* Debug */,
+				42CF2DD030C1A202000DEB0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		42CF2DD130C1A202000DEB0F /* Build configuration list for PBXNativeTarget "RetailMobileUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42CF2DD230C1A202000DEB0F /* Debug */,
+				42CF2DD330C1A202000DEB0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		42CF2DD430C1A325000DEB0F /* XCLocalSwiftPackageReference "Packages/Catalog" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Catalog;
+		};
+		42CF2DD730C1A34B000DEB0F /* XCLocalSwiftPackageReference "Packages/Cart" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Cart;
+		};
+		42CF2DDA30C1A365000DEB0F /* XCLocalSwiftPackageReference "Packages/Account" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Account;
+		};
+		42CF2DDD30C1A378000DEB0F /* XCLocalSwiftPackageReference "Packages/Checkout" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Checkout;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		42CF2DD530C1A326000DEB0F /* Catalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Catalog;
+		};
+		42CF2DD830C1A34B000DEB0F /* Cart */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Cart;
+		};
+		42CF2DDB30C1A366000DEB0F /* Account */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Account;
+		};
+		42CF2DDE30C1A378000DEB0F /* Checkout */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Checkout;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 42CF2DA230C1A1FF000DEB0F /* Project object */;
+}

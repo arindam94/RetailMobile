@@ -1,0 +1,21 @@
+# Xcode & User Settings
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Build Artifacts & DerivedData
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcresult
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/**/.build/
+Packages/**/.swiftpm/
+
+# macOS
+.DS_Store
