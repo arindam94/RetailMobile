@@ -1,0 +1,61 @@
+name: PR Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Build and Test
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode version
+        run: sudo xcode-select -s /Applications/Xcode_16.2.app/Contents/Developer || xcodebuild -version
+
+      - name: Resolve Swift Package dependencies
+        run: xcodebuild -resolvePackageDependencies -project RetailMobile.xcodeproj -scheme RetailMobile
+
+      - name: Find available iPhone Simulator
+        id: sim
+        run: |
+          SIM_ID=$(xcrun simctl list devices available iPhone | grep -m 1 -oE '[0-9A-F-]{36}')
+          echo "simulator_id=$SIM_ID" >> "$GITHUB_OUTPUT"
+          echo "Selected Simulator ID: $SIM_ID"
+
+      - name: Run Catalog package unit tests
+        run: |
+          (cd Packages/Catalog && xcodebuild test \
+            -scheme Catalog \
+            -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.simulator_id }}")
+
+      - name: Build and test RetailMobile app
+        run: |
+          xcodebuild test \
+            -project RetailMobile.xcodeproj \
+            -scheme RetailMobile \
+            -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.simulator_id }}" \
+            -resultBundlePath TestResults.xcresult
+
+      - name: Upload test results artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-test-results
+          path: TestResults.xcresult
+          retention-days: 7
